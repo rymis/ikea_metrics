@@ -66,4 +66,4 @@ Without credentials, the request is anonymous. For HTTP Basic authentication, ei
 
 Use HTTPS for remote authenticated requests and keep the credentials file private (for example, `chmod 600`). Prefer the file over `--password`, which can expose the password in shell history and process listings.
 
-Each series is named `ikea_matter_<cluster>_<attribute>` in snake case and labelled with `endpoint_id`, `cluster_id`, and `attribute_id`. Samples use the snapshot timestamp in milliseconds and native Matter units. Booleans become `0` or `1`; large integers can lose precision because VictoriaMetrics stores floating-point values. Text, nulls, and structured values are not pushed. HTTP errors return a nonzero exit status.
+This application only exports values with attribute "MeasuredValue", so it does not export your color temperature and other settings but exports temperature and relative humidity.
